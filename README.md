@@ -44,6 +44,7 @@ Lidar-equipped drones are used in applications such as surveying, mapping, fores
 
 ## Software & Processing Tools
 
+- [CADground](https://github.com/flatlogic/cadground) — Open-source 3D agent harness for inspecting captured point clouds, taking measurements and reconstructing editable CAD.
 - [CloudCompare](https://www.cloudcompare.org/) — Open-source 3D point cloud and mesh processing software.
 - [LAStools](https://rapidlasso.com/lastools/) — Popular tools for Lidar data processing and management.
 - [Pix4Dmapper](https://www.pix4d.com/product/pix4dmapper-photogrammetry-software) — Photogrammetry software that supports Lidar integration.
